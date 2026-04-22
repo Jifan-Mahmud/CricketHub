@@ -1,0 +1,246 @@
+[
+  {
+    "playerName": "Virat Kohli",
+    "playerCountry": "India",
+    "playerType": "Batsman",
+    "rating": 92,
+    "battingStyle": "Right-handed",
+    "bowlingStyle": "Right-arm medium",
+    "price": 15.5,
+    "playerImage": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRG7ZYjyzpBSv9_4Mgz9j9j-70iDcW2kFyCOJteK1jdOGp69evFSdqdefkfK7IX1XcfoRRKgeT7aq5TS4qk-40ZLQulz03dvQruLMBNun1&s=10"
+  },
+  
+  {
+    "playerName": "Jasprit Bumrah",
+    "playerCountry": "India",
+    "playerType": "Bowler",
+    "rating": 93,
+    "battingStyle": "Right-handed",
+    "bowlingStyle": "Right-arm fast",
+    "price": 14.5,
+    "playerImage": "https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcRZyu1IHeq2NnZcpAndfsel06KbbBdFun-KA1MbXwDttY-GO6nDc33MW2dcEHK13FFieoxgn0Z17nlrLwXBnqaT2Yam484c3gI-c47r22lNdlZyPdDA39ZCubiGJkfjvxzGQsbz4LYlOBdO&s=19"
+  },
+  {
+    "playerName": "Ben Stokes",
+    "playerCountry": "England",
+    "playerType": "All-rounder",
+    "rating": 88,
+    "battingStyle": "Left-handed",
+    "bowlingStyle": "Right-arm fast-medium",
+    "price": 14.0,
+    "playerImage": "https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcQZebKgfmL655b4F0ZDX9e8zWHyY9UGd5bBrmQMxRsoucOsULPL8_hc65NUbrW1Ec-yLluCE7FhEagvYkvNQJc4Xy-mEktea1Vt8n3Wi7DbS3s_5XL8-XfvhuHRVYTaizsnIUPcuBE1ehMe&s=19"
+  },
+  {
+    "playerName": "Joe Root",
+    "playerCountry": "England",
+    "playerType": "Batsman",
+    "rating": 89,
+    "battingStyle": "Right-handed",
+    "bowlingStyle": "Right-arm offbreak",
+    "price": 13.5,
+    "playerImage": "https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcRTMBRuOPnY-jH-eznaS3Az8iV2OMDHAMhJ4mgftaZ8e0i0ptxH13BNUQtHlC5O0rv4UYdi7vt74Vtqx9u-sgkdRGjKpUrn1kQopq2MZ7FE-P60tRCYCPrObc2PXozJh38bzRigQrmgyLA&s=19"
+  },
+  {
+    "playerName": "Pat Cummins",
+    "playerCountry": "Australia",
+    "playerType": "Bowler",
+    "rating": 90,
+    "battingStyle": "Right-handed",
+    "bowlingStyle": "Right-arm fast",
+    "price": 12.5,
+    "playerImage": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ04ylCvPjUN8BRBrZubNxmkAyR-533wBsWD8jty29rVTVr2DX52IL_LLAp2kpNR26ZxJbYJUi6pWbwd_0ZHoyoSwlLnQJhyWs_kAfovmnjNA&s=10"
+  },
+  {
+    "playerName": "Steve Smith",
+    "playerCountry": "Australia",
+    "playerType": "Batsman",
+    "rating": 91,
+    "battingStyle": "Right-handed",
+    "bowlingStyle": "Right-arm legbreak",
+    "price": 14.0,
+    "playerImage": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHrZzk7WB0u3hAxjsyAEghdafPtL3zOUtvaiE5GMEpzNt7c1TKSEZh20C616bBVtGrzX6IiH9dWSYovBXS3K-4Cr6hwKPRt3s5F98JhnKhFw&s=10"
+  },
+  {
+    "playerName": "David Warner",
+    "playerCountry": "Australia",
+    "playerType": "Batsman",
+    "rating": 86,
+    "battingStyle": "Left-handed",
+    "bowlingStyle": "Right-arm legbreak",
+    "price": 12.0,
+    "playerImage": "data:image/webp;base64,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"
+  },
+  {
+    "playerName": "Kane Williamson",
+    "playerCountry": "New Zealand",
+    "playerType": "Batsman",
+    "rating": 89,
+    "battingStyle": "Right-handed",
+    "bowlingStyle": "Right-arm offbreak",
+    "price": 13.0,
+    "playerImage": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoH6wsU47wu_tGdOGyzgV0hrr6diO02eye_-c6BB5mwwvay3pKWz3y5vHpmP1kkHiTIt4xcq7FMxPbBwgI1IWqYL7AxAYLO2yUgtP0QFbYdQ&s=10"
+  },
+  {
+    "playerName": "Trent Boult",
+    "playerCountry": "New Zealand",
+    "playerType": "Bowler",
+    "rating": 88,
+    "battingStyle": "Right-handed",
+    "bowlingStyle": "Left-arm fast-medium",
+    "price": 11.5,
+    "playerImage": "https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcTjxLWyRfcvnjGrdLI3VmazyThZvAf4tG_lDKpfSbSJQx-6Q-heFJgG0d80erX6SqAWluLkg7XxRw53L8TK2OcSjfoNQsEx0QtHUzNyq51SXZbfCol98fZ4ngYqrdLzyyOBpHnVn0YuiTk&s=19"
+  },
+  {
+    "playerName": "Rashid Khan",
+    "playerCountry": "Afghanistan",
+    "playerType": "Bowler",
+    "rating": 91,
+    "battingStyle": "Right-handed",
+    "bowlingStyle": "Right-arm legbreak",
+    "price": 11.0,
+    "playerImage": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNPzYmvhzcRDgKDxpFVD8JML1RTwCRZmwczT22aALAgllkAo4R-nHPRHmM9hRh43lEr6-qKsyq0cIOQdaoYDPLeUXsDhiM6BJxA5CgQLne&s=10"
+  },
+  
+  {
+    "playerName": "Shakib Al Hasan",
+    "playerCountry": "Bangladesh",
+    "playerType": "All-rounder",
+    "rating": 86,
+    "battingStyle": "Left-handed",
+    "bowlingStyle": "Left-arm orthodox",
+    "price": 11.5,
+    "playerImage": "data:image/jpeg;base64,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"
+  },
+  {
+    "playerName": "Babar Azam",
+    "playerCountry": "Pakistan",
+    "playerType": "Batsman",
+    "rating": 92,
+    "battingStyle": "Right-handed",
+    "bowlingStyle": "Right-arm offbreak",
+    "price": 14.0,
+    "playerImage": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTOXZ1FrbvWyXpOH_SZXDURVB2j34cg5t8dk8ozWPqClUFJVXqwjQ9hEYkAhsmw-wmEWDuo5w6GOAxlbsoUpmBx6JppgwjICQIjDwMvYVR&s=10"
+  },
+  {
+    "playerName": "Shaheen Afridi",
+    "playerCountry": "Pakistan",
+    "playerType": "Bowler",
+    "rating": 89,
+    "battingStyle": "Left-handed",
+    "bowlingStyle": "Left-arm fast",
+    "price": 13.0,
+    "playerImage": "https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcR9xnOLLCcckkKWP4ciC6M5eIuklSjV7RdB5G-KDx-EXjRUq9X-67uwZKC4GpiIMhf-pX7EKibTQC-FSX6nW97pTMWFVRsHjtwJvrrEYMhU2h23CCZqCwJAWYyKsxWBG7nYETxKAmNHCIo0&s=19"
+  },
+  {
+    "playerName": "Jos Buttler",
+    "playerCountry": "England",
+    "playerType": "Wicket-keeper",
+    "rating": 87,
+    "battingStyle": "Right-handed",
+    "bowlingStyle": "None",
+    "price": 12.0,
+    "playerImage": "https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcTVuCXcDoXtzAQIRLZLa7dDQfQfFvbX-ankV8OAusXdXturKuuFBJMuelL9sY7I79v7msO3RSpVG-JvNP8qcTLL5CUwVI0rLoNTj7tCrS64INogeLfJ3HejjfkeNAkdGL-t1SrfPm-GMS9g&s=19"
+  },
+  {
+    "playerName": "Quinton de Kock",
+    "playerCountry": "South Africa",
+    "playerType": "Wicket-keeper",
+    "rating": 86,
+    "battingStyle": "Left-handed",
+    "bowlingStyle": "None",
+    "price": 11.0,
+    "playerImage": "https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcTfzmXNSI2BJdsHd6Kq-edBMSI4evIstYjcx8rrXA2cnnjZLD4gMeCQiGk3y2p0E40hbUW91SqDshvf8zr4EO2TWxvBtH9wsFkanpA_m4B_assYhUOWQt9w_7R-3JxwrvUhoGQyP-rKL48&s=19"
+  },
+  {
+    "playerName": "David Miller",
+    "playerCountry": "South Africa",
+    "playerType": "Batsman",
+    "rating": 84,
+    "battingStyle": "Left-handed",
+    "bowlingStyle": "Right-arm offbreak",
+    "price": 10.0,
+    "playerImage": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5KT9YcbSSOaXIIIEFN1LYqjjvxfje_YI3r3dGsrj20TzKg-T_10bZuk6b0Xax_QwrCF1cGCACnDf6d5-sVJkVKT-UR1Kh5n2CVb7o8CNq&s=10"
+  },
+  {
+    "playerName": "Andre Russell",
+    "playerCountry": "West Indies",
+    "playerType": "All-rounder",
+    "rating": 85,
+    "battingStyle": "Right-handed",
+    "bowlingStyle": "Right-arm fast",
+    "price": 11.5,
+    "playerImage": "https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcQ707fAUPpzecZ9u0NAJaUewc2NhkU2c6AJCgpc12lK_c8H8fBAb8pHRG_msbsyujqEcsyWSGeNYtBHXY5i8P7w9J9WPjUF83nuUdCaVLAWHQ7P3RYgcQJRVNoJ73O14VSLZUZ4ueNpriq8&s=19"
+  },
+  {
+    "playerName": "Kieron Pollard",
+    "playerCountry": "West Indies",
+    "playerType": "All-rounder",
+    "rating": 83,
+    "battingStyle": "Right-handed",
+    "bowlingStyle": "Right-arm medium",
+    "price": 10.5,
+    "playerImage": "https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcQaO3gBFSl_p_GM1gi9c0hmyZYO2CGgPFL12zDf6h4Ww-fWnZWG-pcRjnZdnutnrWPVLdFxnuAfgSA3STJACyRacXQ6Z_WHgauGOYthRF5_w5qpa8_phmPC6czYaUHrSif5VcRPxtXAwvs&s=19"
+  },
+  {
+    "playerName": "Nicholas Pooran",
+    "playerCountry": "West Indies",
+    "playerType": "Wicket-keeper",
+    "rating": 85,
+    "battingStyle": "Left-handed",
+    "bowlingStyle": "None",
+    "price": 11.0,
+    "playerImage": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlJoY_-bVcnrjqLK0UvipgiK-QzHv3S1RsQQc1PkdaaCysDkeN-rNjGfNhC0jkE4fGxCSEyuCt8kxPnUIHHFJ0-qvRL-GFAptCUeXyxTAqqw&s=10"
+  },
+  {
+    "playerName": "Glenn Maxwell",
+    "playerCountry": "Australia",
+    "playerType": "All-rounder",
+    "rating": 87,
+    "battingStyle": "Right-handed",
+    "bowlingStyle": "Right-arm offbreak",
+    "price": 12.0,
+    "playerImage": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlI7949L5NGy64UNoZ7drJ-eG4Y95crx1IYcE5s2pJzotXPrZ4I3nMFmQ31YhrZ1sDUSwHd-W4meGeQzSsbDaOdquPKhk_XJX7xWZQbWfppQ&s=10"
+  },
+  {
+    "playerName": "Mitchell Starc",
+    "playerCountry": "Australia",
+    "playerType": "Bowler",
+    "rating": 88,
+    "battingStyle": "Left-handed",
+    "bowlingStyle": "Left-arm fast",
+    "price": 12.5,
+    "playerImage": "https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcSOq0wvu04-Y7bW-WIgkqRJ_poDWvfN5GnT-TwD0gWwiP3qvQiEyKwVkG0wTJG_6jIXORpKWC4DD9fDXASF0UazPzSunJ4384gRoox8_ircGhHZwsN7ZBtMAKqDTKAlinJhclUodTYnqy73&s=19"
+  },
+ 
+  {
+    "playerName": "Lockie Ferguson",
+    "playerCountry": "New Zealand",
+    "playerType": "Bowler",
+    "rating": 85,
+    "battingStyle": "Right-handed",
+    "bowlingStyle": "Right-arm fast",
+    "price": 10.0,
+    "playerImage": "https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcThc1aewpiRovYcDbqw8a2xeW_F1i3QjHWi1i8qKPi25U63GGCtDXTcx_Y40fNF2bjNsWAmRqISBwyPLCVMYEzhC7GwvaPK-vhT4lwJ7bcc7YS_NhY4GAXUcJibFOncxrvVqx7DF0iy6YE&s=19"
+  },
+  
+  {
+    "playerName": "Litton Das",
+    "playerCountry": "Bangladesh",
+    "playerType": "Wicket-keeper",
+    "rating": 83,
+    "battingStyle": "Right-handed",
+    "bowlingStyle": "None",
+    "price": 9.5,
+    "playerImage": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsitZStEolQ_MuJX0ZRteC_h3Zt7Tmw13pxcUbfrVvMA-czBszu7CxOzFjqYNuslvCLhCN3sIyhhGPFBOwyMTqoDco-mfkS8lXCaFaG_yG&s=10"
+  },
+  {
+    "playerName": "Mustafizur Rahman",
+    "playerCountry": "Bangladesh",
+    "playerType": "Bowler",
+    "rating": 84,
+    "battingStyle": "Left-handed",
+    "bowlingStyle": "Left-arm fast-medium",
+    "price": 10.0,
+    "playerImage": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnIgqCH3g2XAMf_Q36NIMw_ze0xFKfmCC6bfmwfy5VlB5GNw-rKBudA1UuGNSepIsVJJdAisak85U-otzkvM2S7sU3viQ7Akc0VIFk1H7ZLw&s=10"
+  }
+]
